@@ -1,0 +1,1736 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>EcoEnergy Quest — Learning Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-bolt">⚡</span>
+      <span class="logo-text">EcoLearn</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#overview"   class="nav-link">Overview</a>
+      <a href="#pollution"  class="nav-link">🌫️ Pollution</a>
+      <a href="#videos"     class="nav-link">▶ Videos</a>
+      <a href="#articles"   class="nav-link">📰 Articles</a>
+      <a href="#livingroom" class="nav-link">Rooms</a>
+      <a href="#glossary"   class="nav-link">Glossary</a>
+      <a href="#quiz-cta"   class="nav-cta">Play Game →</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+    <div class="grid-lines"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">📚 Reading Material</div>
+    <h1 class="hero-title">
+      Master <em>Energy</em><br/>Save the Planet
+    </h1>
+    <p class="hero-sub">
+      Everything you need to ace the EcoEnergy Quest game — from LED bulbs to data center cooling. Study each room, understand every appliance, and go green.
+    </p>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">5</span><span class="stat-label">Rooms</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">15</span><span class="stat-label">Appliances</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Articles</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num">12</span><span class="stat-label">Videos</span></div>
+    </div>
+    <div class="hero-actions">
+      <a href="#overview" class="btn-primary">Start Reading ↓</a>
+      <a href="#quiz-cta" class="btn-ghost">Play the Game →</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="house-card">
+      <div class="house-icon">🏠</div>
+      <div class="house-floors">
+        <div class="floor floor-lr active" data-room="Living Room">🛋️ Living Room</div>
+        <div class="floor floor-k" data-room="Kitchen">🍳 Kitchen</div>
+        <div class="floor floor-b" data-room="Bedroom">🛏️ Bedroom</div>
+        <div class="floor floor-o" data-room="Office">💼 Office</div>
+        <div class="floor floor-d" data-room="Data Center">🗄️ Data Center</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ OVERVIEW ══════════════ -->
+<section class="section overview-section" id="overview">
+  <div class="container">
+    <div class="section-tag">🌍 Why It Matters</div>
+    <h2 class="section-title">The Energy Crisis at Home</h2>
+    <p class="section-sub">Households account for nearly <strong>21%</strong> of global energy consumption. Small changes in daily habits can create massive, lasting impact.</p>
+
+    <div class="overview-grid">
+      <div class="overview-card card-highlight">
+        <div class="ov-icon">💡</div>
+        <h3>LED Revolution</h3>
+        <p>Switching from incandescent to LED bulbs saves <strong>75%</strong> electricity per bulb and lasts <strong>25× longer</strong> — 25,000 hours vs 1,000 hours.</p>
+        <div class="fact-pill">⚡ Saves ₹500–₹800/year per bulb</div>
+      </div>
+      <div class="overview-card">
+        <div class="ov-icon">❄️</div>
+        <h3>AC Impact</h3>
+        <p>Air conditioners are the <strong>single biggest</strong> electricity consumer in most Indian homes, often 40–50% of the electricity bill in summer.</p>
+        <div class="fact-pill">🌡️ Every 1°C lower = 6% more consumption</div>
+      </div>
+      <div class="overview-card">
+        <div class="ov-icon">📊</div>
+        <h3>BEE Star Ratings</h3>
+        <p>India's Bureau of Energy Efficiency (BEE) rates appliances 1–5 stars. A <strong>5-star</strong> rated appliance can save up to <strong>50%</strong> vs a 1-star model.</p>
+        <div class="fact-pill">⭐ Always choose 5-star rated appliances</div>
+      </div>
+      <div class="overview-card">
+        <div class="ov-icon">👻</div>
+        <h3>Phantom Load</h3>
+        <p>Devices left on <strong>standby mode</strong> continue drawing power — called phantom or vampire load. This silent waste can account for <strong>10%</strong> of your bill.</p>
+        <div class="fact-pill">🔌 Unplug chargers when not in use</div>
+      </div>
+      <div class="overview-card">
+        <div class="ov-icon">☀️</div>
+        <h3>Solar & Renewables</h3>
+        <p>India targets <strong>500 GW</strong> of renewable energy by 2030. Home solar installations have dropped <strong>90%</strong> in cost over the last decade.</p>
+        <div class="fact-pill">🌞 Net metering lets you sell power back</div>
+      </div>
+      <div class="overview-card">
+        <div class="ov-icon">🌿</div>
+        <h3>Carbon Footprint</h3>
+        <p>Each kWh of electricity from coal emits about <strong>0.82 kg CO₂</strong>. An average Indian home produces roughly <strong>1.5 tonnes</strong> of CO₂ per year from electricity alone.</p>
+        <div class="fact-pill">♻️ Efficiency = fewer emissions</div>
+      </div>
+    </div>
+
+    <!-- Energy units explainer -->
+    <div class="units-box">
+      <h3 class="units-title">⚡ Understanding Energy Units</h3>
+      <div class="units-grid">
+        <div class="unit-item">
+          <div class="unit-sym">W</div>
+          <div class="unit-name">Watt</div>
+          <div class="unit-desc">Rate of power use (like speed)</div>
+        </div>
+        <div class="unit-arrow">→</div>
+        <div class="unit-item">
+          <div class="unit-sym">kW</div>
+          <div class="unit-name">Kilowatt</div>
+          <div class="unit-desc">1000 Watts</div>
+        </div>
+        <div class="unit-arrow">×</div>
+        <div class="unit-item">
+          <div class="unit-sym">h</div>
+          <div class="unit-name">Hours used</div>
+          <div class="unit-desc">Duration of use</div>
+        </div>
+        <div class="unit-arrow">=</div>
+        <div class="unit-item highlight-unit">
+          <div class="unit-sym">kWh</div>
+          <div class="unit-name">Unit of Electricity</div>
+          <div class="unit-desc">What your meter measures — you pay per kWh</div>
+        </div>
+      </div>
+      <p class="units-example">Example: A <strong>100W bulb</strong> running for <strong>10 hours</strong> = <strong>1 kWh</strong> (1 unit of electricity billed)</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ LIVING ROOM ══════════════ -->
+<section class="section room-section" id="livingroom" data-color="#f59e0b">
+  <div class="room-header amber-header">
+    <div class="container">
+      <div class="room-header-inner">
+        <div class="room-emoji-big">🛋️</div>
+        <div>
+          <div class="room-level-tag">Level 1</div>
+          <h2 class="room-title">Living Room</h2>
+          <p class="room-tagline">Where families gather — and electricity flows</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="appliance-grid">
+
+      <!-- Television -->
+      <div class="appliance-card" id="appliance-tv">
+        <div class="appliance-header">
+          <span class="app-icon">📺</span>
+          <div>
+            <h3 class="app-name">Television</h3>
+            <span class="app-watt amber-tag">100 – 400 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>LED/OLED TVs consume <strong>30–50% less</strong> than older LCD/plasma screens</li>
+            <li>A <strong>55-inch LED TV</strong> uses ~100W; plasma of same size used ~300W</li>
+            <li>Standby mode still draws <strong>5–15W</strong> — turn off at the plug</li>
+            <li>HDR and 4K modes increase consumption by up to <strong>30%</strong></li>
+            <li>Smart TVs draw extra power for network connectivity in standby</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Electric shock risk from damaged power cables or rear panel</li>
+            <li>Overheating if rear ventilation is blocked — keep 10cm clearance</li>
+            <li>Screen impact hazard — mount securely or use stable furniture</li>
+            <li>Never spray liquids directly on screen or ports</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Enable <strong>energy-saving / eco mode</strong> in picture settings</li>
+            <li>Reduce brightness by 30% — barely noticeable, saves ~20% power</li>
+            <li>Use a <strong>smart plug with timer</strong> to auto-off at midnight</li>
+            <li>Prefer <strong>streaming on mobile/tablet</strong> for single-viewer watching</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Plasma (old)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">300W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">LCD/LED</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:50%;background:#f59e0b"></div></div>
+            <span class="compare-val">150W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">OLED</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:33%;background:#22c55e"></div></div>
+            <span class="compare-val">100W</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ceiling Fan -->
+      <div class="appliance-card" id="appliance-fan">
+        <div class="appliance-header">
+          <span class="app-icon">🌀</span>
+          <div>
+            <h3 class="app-name">Ceiling Fan</h3>
+            <span class="app-watt amber-tag">50 – 80 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>A ceiling fan uses only <strong>50–80W</strong> vs AC at 1000–2500W — 20× cheaper</li>
+            <li>A fan cools by <strong>wind chill effect</strong>, not by reducing temperature</li>
+            <li>BLDC (Brushless DC) ceiling fans use only <strong>28–35W</strong> — 50% less than regular</li>
+            <li>Running a fan 8 hrs/day costs about <strong>₹12–18 per month</strong></li>
+            <li>In mild weather (< 30°C), a fan alone is usually sufficient</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Blade injury if installed too low — minimum <strong>2.1m ceiling clearance</strong></li>
+            <li>Use ceiling hook anchored in concrete or beam — never just drywall</li>
+            <li>Turn off before cleaning; never touch blades while rotating</li>
+            <li>Check for wobble regularly — loose screws can cause blade detachment</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>In summer: set blades to rotate <strong>counter-clockwise</strong> for downdraft</li>
+            <li>In winter: clockwise rotation at low speed circulates warm air down</li>
+            <li><strong>Turn off when leaving</strong> — fans cool people, not rooms</li>
+            <li>Upgrade to a <strong>5-star BLDC fan</strong> and save ₹500+/year</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">AC (1 ton)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">1000W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Regular fan</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:7%;background:#f59e0b"></div></div>
+            <span class="compare-val">75W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">BLDC fan</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:3%;background:#22c55e"></div></div>
+            <span class="compare-val">32W</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Light -->
+      <div class="appliance-card" id="appliance-light">
+        <div class="appliance-header">
+          <span class="app-icon">💡</span>
+          <div>
+            <h3 class="app-name">Room Light</h3>
+            <span class="app-watt amber-tag">8 – 15 W (LED)</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>LED bulbs are <strong>90% more efficient</strong> than incandescent — only 5% of incandescent energy becomes light; 95% is heat</li>
+            <li>LED lifespan: <strong>25,000 hours</strong>; Incandescent: 1,000 hours</li>
+            <li>A 9W LED produces the same light as a <strong>60W incandescent</strong></li>
+            <li>CFL saves 75% over incandescent but contains <strong>mercury</strong> — dispose carefully</li>
+            <li>Lighting accounts for <strong>10–15%</strong> of typical household electricity</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Never use higher wattage than the fixture's rated maximum</li>
+            <li>Broken CFL releases mercury vapor — ventilate room and dispose at collection point</li>
+            <li>Ensure fixtures are dry before installing/replacing bulbs</li>
+            <li>Don't leave incandescent bulbs touching fabric (fire hazard)</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Use <strong>motion sensors</strong> in corridors and bathrooms — 80% energy saving</li>
+            <li>Task lighting (desk lamp) beats illuminating an entire room for one person</li>
+            <li>Warm white (2700–3000K) for living rooms; cool white (5000K+) for reading</li>
+            <li><strong>Dimmer switches</strong> compatible with LED can save 20–50%</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Incandescent</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">60W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">CFL</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:25%;background:#f59e0b"></div></div>
+            <span class="compare-val">15W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">LED</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:15%;background:#22c55e"></div></div>
+            <span class="compare-val">9W</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end appliance-grid -->
+  </div>
+</section>
+
+<!-- ══════════════ KITCHEN ══════════════ -->
+<section class="section room-section" id="kitchen" data-color="#10b981">
+  <div class="room-header green-header">
+    <div class="container">
+      <div class="room-header-inner">
+        <div class="room-emoji-big">🍳</div>
+        <div>
+          <div class="room-level-tag">Level 2</div>
+          <h2 class="room-title">Kitchen</h2>
+          <p class="room-tagline">Cook smart, waste less, save more</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="appliance-grid">
+
+      <!-- Refrigerator -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🧊</span>
+          <div>
+            <h3 class="app-name">Refrigerator</h3>
+            <span class="app-watt green-tag">150 – 400 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>Refrigerators run <strong>24/7</strong> — making them one of the biggest annual electricity costs</li>
+            <li>Inverter compressor fridges use <strong>30–50% less</strong> energy than standard models</li>
+            <li>Frost-free models use <strong>10–15% more</strong> than manual-defrost</li>
+            <li>Ideal fridge temp: <strong>3–5°C</strong>; freezer: <strong>-18°C</strong></li>
+            <li>A worn door seal can increase energy use by <strong>up to 25%</strong></li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Refrigerant (R134a/R600a) gas can cause frostbite on skin contact — call a technician for leaks</li>
+            <li>Keep condenser coils clean — dust buildup is a fire risk</li>
+            <li>Don't store flammable chemicals inside the refrigerator</li>
+            <li>Food poisoning risk if temperature rises above <strong>8°C</strong></li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li><strong>Keep away from heat sources</strong> (oven, sunlight) — increases workload</li>
+            <li>Allow hot food to cool before storing — reduces compressor effort</li>
+            <li>Fill empty spaces with water bottles — helps maintain temperature</li>
+            <li>Clean door seals monthly and check for gaps</li>
+            <li>Defrost manually if ice builds up beyond 6mm thickness</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Old (1-star)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">800 kWh/yr</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">3-star</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:55%;background:#f59e0b"></div></div>
+            <span class="compare-val">440 kWh/yr</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">5-star inverter</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:30%;background:#22c55e"></div></div>
+            <span class="compare-val">240 kWh/yr</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Microwave -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">📡</span>
+          <div>
+            <h3 class="app-name">Microwave Oven</h3>
+            <span class="app-watt green-tag">600 – 1200 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>A microwave is <strong>80% more efficient</strong> than a conventional oven for small portions</li>
+            <li>It heats food in <strong>minutes vs 30–60 minutes</strong> for an oven</li>
+            <li>Standby mode draws <strong>1–3W continuously</strong> — unplug when not in use</li>
+            <li>Microwaves heat water molecules inside food — no need to preheat</li>
+            <li>The most <strong>energy-efficient cooking method</strong> for reheating</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li><strong>Never use metal</strong> inside — arcing and fire hazard</li>
+            <li>Burns from steam escaping sealed containers — pierce film covers</li>
+            <li>Certain plastics release chemicals — use only microwave-safe containers</li>
+            <li>Eggs in shell can explode — always crack before microwaving</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Use microwave for reheating and small portions — big energy saver</li>
+            <li>Cover food with a microwave-safe lid to <strong>reduce cooking time by 25%</strong></li>
+            <li>Use power-level settings — 70% power for larger items ensures even heating</li>
+            <li><strong>Unplug</strong> after use to eliminate phantom standby load</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Electric Oven</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">2000W / 30min</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Microwave</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:20%;background:#22c55e"></div></div>
+            <span class="compare-val">800W / 4min</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Electric Kettle -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">☕</span>
+          <div>
+            <h3 class="app-name">Electric Kettle</h3>
+            <span class="app-watt green-tag">1200 – 3000 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>Despite high wattage, it boils water in <strong>2–4 minutes</strong> — far less energy than stovetop</li>
+            <li>Scale (limescale) buildup can <strong>reduce efficiency by 20%</strong> and increase boiling time</li>
+            <li>Only boil the water you need — boiling 1L when you need 1 cup wastes <strong>5× the energy</strong></li>
+            <li>Modern kettles auto shut-off at boiling — never forget and waste energy</li>
+            <li>A variable temperature kettle saves energy for green tea (80°C) vs boiling (100°C)</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li><strong>Never turn on empty</strong> — heating element burns out and is a fire hazard</li>
+            <li>Keep away from water splashes and wet surfaces</li>
+            <li>Steam from spout causes serious burns — keep lid closed during boiling</li>
+            <li>Check for cracks in the body before each use</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Use <strong>minimum water level</strong> markings to avoid overfilling</li>
+            <li>Descale monthly with a <strong>citric acid solution</strong> or white vinegar</li>
+            <li>If re-boiling, reboil only the water used — don't dump and refill</li>
+            <li>Insulated kettles keep water hot longer, reducing the need to reboil</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Gas stove</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:75%;background:#f59e0b"></div></div>
+            <span class="compare-val">6 min</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Electric kettle</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:30%;background:#22c55e"></div></div>
+            <span class="compare-val">2.5 min</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ BEDROOM ══════════════ -->
+<section class="section room-section" id="bedroom" data-color="#8b5cf6">
+  <div class="room-header violet-header">
+    <div class="container">
+      <div class="room-header-inner">
+        <div class="room-emoji-big">🛏️</div>
+        <div>
+          <div class="room-level-tag">Level 3</div>
+          <h2 class="room-title">Bedroom</h2>
+          <p class="room-tagline">Rest well, charge smart, stay cool efficiently</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="appliance-grid">
+
+      <!-- AC -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">❄️</span>
+          <div>
+            <h3 class="app-name">Air Conditioner</h3>
+            <span class="app-watt violet-tag">1000 – 2500 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>AC is the <strong>highest-consuming appliance</strong> in most Indian homes</li>
+            <li><strong>Inverter AC</strong> varies compressor speed — saves 30–50% vs fixed-speed</li>
+            <li>Setting at <strong>24°C</strong> vs 18°C saves up to 36% electricity (6% per degree)</li>
+            <li>1 Ton = 3.5 kW of cooling capacity; doesn't directly mean power consumption</li>
+            <li><strong>ISEER rating</strong> (Indian Seasonal Energy Efficiency Ratio) — higher is better</li>
+            <li>Regular filter cleaning improves efficiency by <strong>5–15%</strong></li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Refrigerant leaks (R22, R410A) can cause dizziness and eye irritation</li>
+            <li>Water condensate blockage can cause electrical damage — service annually</li>
+            <li>Don't block outdoor unit airflow — leaves a 50cm clearance around it</li>
+            <li>Faulty wiring in older models — have a certified electrician inspect annually</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Set <strong>sleep mode</strong> — gradually raises temperature at night as body cools</li>
+            <li>Seal doors and windows when AC is running — don't cool the outdoors</li>
+            <li>Use AC with ceiling fan — allows <strong>2°C higher thermostat setting</strong></li>
+            <li>Clean or replace filters <strong>every 2–4 weeks</strong> in heavy use seasons</li>
+            <li>Install in a shaded wall — direct sunlight on the indoor unit reduces efficiency</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Non-inverter (1★)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">1800W avg</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Inverter (3★)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:67%;background:#f59e0b"></div></div>
+            <span class="compare-val">1200W avg</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Inverter (5★)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:44%;background:#22c55e"></div></div>
+            <span class="compare-val">800W avg</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bedside Lamp -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🕯️</span>
+          <div>
+            <h3 class="app-name">Bedside Lamp</h3>
+            <span class="app-watt violet-tag">5 – 25 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>A 7W LED lamp at night is sufficient and uses only <strong>0.056 kWh</strong> for 8 hours</li>
+            <li>Blue-rich light (above 4000K) suppresses <strong>melatonin</strong>, affecting sleep quality</li>
+            <li>Warm white (2700–3000K) is recommended for bedrooms</li>
+            <li>Dimming an LED lamp to 50% saves approximately <strong>35–40%</strong> energy</li>
+            <li>Halogen bedside lamps (35W) can cause burns if fabric touches the bulb</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Keep lamps away from curtains and bedding — fire hazard, especially halogen</li>
+            <li>Use stable bases — tip-over causes bulb shattering and possible fire</li>
+            <li>Don't exceed the lamp's rated wattage on the shade</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Use a <strong>smart plug timer</strong> to automatically turn off after 30–60 minutes</li>
+            <li>Choose a lamp with a built-in <strong>USB charging port</strong> — eliminates a separate charger</li>
+            <li>Use <strong>warm white 2700K LED</strong> at 5–7W for ideal bedside reading light</li>
+            <li>Avoid blue-light lamps for 1 hour before sleep for better sleep quality</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Halogen</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">35W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">CFL</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:43%;background:#f59e0b"></div></div>
+            <span class="compare-val">15W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">LED</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:20%;background:#22c55e"></div></div>
+            <span class="compare-val">7W</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Laptop Charger -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">💻</span>
+          <div>
+            <h3 class="app-name">Laptop Charger</h3>
+            <span class="app-watt violet-tag">45 – 120 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>A charger left plugged in but not charging draws <strong>1–5W phantom load</strong></li>
+            <li>Charging from 20%–80% is more battery-friendly than 0%–100%</li>
+            <li>Modern USB-C chargers have <strong>GaN (Gallium Nitride)</strong> chips — 30% more efficient and smaller</li>
+            <li>Laptop on battery mode consumes <strong>10–20% less</strong> than plugged in (CPU throttling)</li>
+            <li>A laptop uses 5–10× less energy per hour than a desktop with monitor</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Counterfeit/cheap chargers lack safety circuits — fire and shock risk</li>
+            <li>Never use charger with frayed, kinked, or exposed wires</li>
+            <li>Don't cover charger with books, cushions, or bedding — heat builds up</li>
+            <li>Overcharging lithium batteries over time reduces capacity and can swell</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li><strong>Unplug the charger</strong> from the wall socket when not in use</li>
+            <li>Enable <strong>battery saver mode</strong> when away from desk — extends charge and CPU efficiency</li>
+            <li>Keep battery between <strong>20–80%</strong> for longevity — don't always charge to 100%</li>
+            <li>Use original or MFi/USB-IF certified chargers only</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Gaming laptop charger</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">120W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Standard laptop</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:55%;background:#f59e0b"></div></div>
+            <span class="compare-val">65W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Ultrabook/GaN</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:38%;background:#22c55e"></div></div>
+            <span class="compare-val">45W</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ OFFICE ══════════════ -->
+<section class="section room-section" id="office" data-color="#3b82f6">
+  <div class="room-header blue-header">
+    <div class="container">
+      <div class="room-header-inner">
+        <div class="room-emoji-big">💼</div>
+        <div>
+          <div class="room-level-tag">Level 4</div>
+          <h2 class="room-title">Office</h2>
+          <p class="room-tagline">Productive and green — efficiency in every watt</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="appliance-grid">
+
+      <!-- Desktop Computer -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🖥️</span>
+          <div>
+            <h3 class="app-name">Desktop Computer</h3>
+            <span class="app-watt blue-tag">200 – 500 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>Desktop + monitor uses <strong>200–500W</strong>; a laptop does the same work in <strong>30–65W</strong></li>
+            <li>Sleep mode reduces power to <strong>1–5W</strong>; set it to activate after 5 minutes</li>
+            <li>Gaming PCs with dedicated GPUs can draw <strong>400–800W</strong> under load</li>
+            <li>An 80+ Gold rated PSU (Power Supply Unit) is <strong>87% efficient</strong> vs 70% for basic units</li>
+            <li>A second monitor doubles display power draw — often 30–60W extra</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Dust accumulation in PSU is a significant fire risk — clean every 6 months</li>
+            <li>Surge protectors recommended — voltage spikes damage components and can shock</li>
+            <li>Improper grounding can cause chassis to carry current — ensure grounded outlet</li>
+            <li>Always power down before opening the case — capacitors retain charge</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Enable <strong>sleep mode after 5 minutes</strong> of inactivity in power settings</li>
+            <li>Use a <strong>power strip with a switch</strong> to cut power to all peripherals at once</li>
+            <li>Upgrade to an <strong>SSD</strong> — uses 80% less power than HDD and boots faster</li>
+            <li>Consider a laptop or mini-PC for typical office tasks — same output, 80% less power</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Gaming desktop</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">500W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Office desktop</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:50%;background:#f59e0b"></div></div>
+            <span class="compare-val">250W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Laptop</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:12%;background:#22c55e"></div></div>
+            <span class="compare-val">60W</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Printer -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🖨️</span>
+          <div>
+            <h3 class="app-name">Printer</h3>
+            <span class="app-watt blue-tag">30 – 500 W (printing)</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>Laser printers draw <strong>300–500W while printing</strong>; inkjet draws only 30–50W</li>
+            <li>Laser printers consume most power during <strong>warm-up phase</strong> — avoid unnecessary warm-ups</li>
+            <li>A printer on standby still draws <strong>5–15W</strong> — turn off at the end of the day</li>
+            <li>Duplex (double-sided) printing reduces paper use by <strong>50%</strong></li>
+            <li>Inkjet printers are better for low-volume/color; laser for high-volume/mono</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Laser toner particles are fine — avoid inhaling — ventilate print rooms</li>
+            <li>Fuser unit inside laser printers reaches <strong>200°C</strong> — paper jam clearance burns</li>
+            <li>Don't reach inside laser printer after a jam without allowing it to cool</li>
+            <li>Ink cartridges contain irritating chemicals — wash hands after changing</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Print in <strong>draft mode</strong> for internal documents — uses 50% less ink and is faster</li>
+            <li>Always enable <strong>duplex printing</strong> by default</li>
+            <li>Use <strong>print preview</strong> to avoid waste — never print unnecessary pages</li>
+            <li>Turn off the printer at the end of the workday — eliminate standby draw</li>
+            <li>Digitize workflows — reduce printing overall using shared drives and e-signatures</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Laser (printing)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">400W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Inkjet (printing)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:10%;background:#22c55e"></div></div>
+            <span class="compare-val">40W</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Air Purifier -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🌬️</span>
+          <div>
+            <h3 class="app-name">Air Purifier</h3>
+            <span class="app-watt blue-tag">30 – 100 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>HEPA filters capture <strong>99.97%</strong> of particles ≥ 0.3 microns (dust, pollen, bacteria)</li>
+            <li>CADR (Clean Air Delivery Rate) — higher means faster air cleaning</li>
+            <li>Running 24/7 at medium speed consumes approximately <strong>0.7–2.4 kWh/day</strong></li>
+            <li>Ozone-generating purifiers can be harmful to respiratory health — avoid them</li>
+            <li>Auto-mode sensors adjust fan speed to air quality — most efficient option</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Some ionizer/ozone models emit ozone above safe levels — check ratings</li>
+            <li>Clogged HEPA filters can cause motor overheating — replace on schedule</li>
+            <li>Keep away from children — fan blades inside are accessible</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Use <strong>Auto mode</strong> — purifier adjusts to actual air quality and saves energy</li>
+            <li>Place in the <strong>center of the room</strong> or near pollution sources, not in a corner</li>
+            <li>Keep doors and windows closed when running for maximum efficiency</li>
+            <li>Replace HEPA filters every <strong>6–12 months</strong> as per manufacturer guidance</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">High speed</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#f59e0b"></div></div>
+            <span class="compare-val">80W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Auto/medium</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:55%;background:#22c55e"></div></div>
+            <span class="compare-val">45W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Low/sleep</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:28%;background:#22c55e"></div></div>
+            <span class="compare-val">22W</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ DATA CENTER ══════════════ -->
+<section class="section room-section" id="datacenter" data-color="#64748b">
+  <div class="room-header slate-header">
+    <div class="container">
+      <div class="room-header-inner">
+        <div class="room-emoji-big">🏢</div>
+        <div>
+          <div class="room-level-tag">Level 5</div>
+          <h2 class="room-title">Data Center</h2>
+          <p class="room-tagline">The invisible giant — digital power at enterprise scale</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+
+    <div class="dc-callout">
+      <span class="dc-callout-icon">⚠️</span>
+      <div>
+        <strong>Did you know?</strong> Global data centers consume approximately <strong>200–250 TWh</strong> of electricity per year — about 1% of global electricity. A large data center can use as much power as a small city!
+      </div>
+    </div>
+
+    <div class="appliance-grid">
+
+      <!-- Server Rack -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🗄️</span>
+          <div>
+            <h3 class="app-name">Server Rack</h3>
+            <span class="app-watt slate-tag">200 – 1000 W/server</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>An idle server can waste <strong>50–80%</strong> of its maximum power draw</li>
+            <li><strong>Virtualization</strong> allows one physical server to run many virtual servers — typical ratio 10:1</li>
+            <li>Server processors alone can draw <strong>80–250W</strong> each under full load</li>
+            <li>PUE (Power Usage Effectiveness) = Total facility power / IT equipment power. Industry average: <strong>1.5</strong>; best-in-class: <strong>1.1</strong></li>
+            <li>Decommissioning unused servers (zombie servers) is the <strong>fastest energy win</strong> in data centers</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>High-voltage (208V–480V) PDUs — only certified electricians should work on live systems</li>
+            <li>Server racks generate intense heat — thermal burns from airflow and components</li>
+            <li>Cable management critical — trip hazards and fire risks from messy wiring</li>
+            <li>Never disable fire suppression systems for convenience</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Enable <strong>BIOS/IPMI power management</strong> — reduces idle CPU power by 30–50%</li>
+            <li>Implement <strong>server virtualization</strong> to consolidate workloads</li>
+            <li>Schedule intensive jobs during <strong>off-peak hours</strong> to spread load</li>
+            <li>Decommission zombie servers — 30% of data center servers are estimated to be dormant</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Full load</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">1000W</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Idle (wasted)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:70%;background:#f59e0b"></div></div>
+            <span class="compare-val">700W (waste)</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Power managed</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:25%;background:#22c55e"></div></div>
+            <span class="compare-val">250W idle</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cooling System -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🌡️</span>
+          <div>
+            <h3 class="app-name">Data Center Cooling</h3>
+            <span class="app-watt slate-tag">2000 – 10,000 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>Cooling typically accounts for <strong>30–40%</strong> of total data center electricity</li>
+            <li>Raising server inlet temperature from 18°C to 27°C saves <strong>4% cooling energy per degree</strong></li>
+            <li><strong>Hot aisle/cold aisle containment</strong> prevents hot and cold air mixing, saving 20–40%</li>
+            <li><strong>Free cooling (economizers)</strong> uses outdoor air when it's cooler — can save up to 70% of cooling energy</li>
+            <li>Liquid cooling (direct-to-chip) is up to <strong>3× more efficient</strong> than air cooling</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Coolant leaks near electrical equipment cause catastrophic short circuits</li>
+            <li>CRAC (Computer Room Air Conditioner) units use high-pressure refrigerants</li>
+            <li>Condensation from cooling units on equipment is an electrical hazard</li>
+            <li>Thermal runaway from cooling failure can damage thousands of servers within minutes</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Implement <strong>hot/cold aisle containment</strong> — blanking panels in unused rack slots</li>
+            <li>Set server inlet temperature to <strong>ASHRAE A2 standard: 27°C</strong> (80.6°F)</li>
+            <li>Use <strong>economizers/free cooling</strong> for climates below 15°C for most of the year</li>
+            <li>Monitor PUE continuously — target below 1.4 for modern facilities</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Traditional air (18°C)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">High cost</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Hot/cold aisle (24°C)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:55%;background:#f59e0b"></div></div>
+            <span class="compare-val">–45% cost</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Liquid + free cooling</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:20%;background:#22c55e"></div></div>
+            <span class="compare-val">–80% cost</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- UPS System -->
+      <div class="appliance-card">
+        <div class="appliance-header">
+          <span class="app-icon">🔋</span>
+          <div>
+            <h3 class="app-name">UPS System</h3>
+            <span class="app-watt slate-tag">500 – 5000 W</span>
+          </div>
+        </div>
+        <div class="app-tabs">
+          <button class="tab-btn active" data-tab="facts">Facts</button>
+          <button class="tab-btn" data-tab="safety">Safety</button>
+          <button class="tab-btn" data-tab="tips">Tips</button>
+        </div>
+        <div class="tab-content active" data-content="facts">
+          <ul class="info-list">
+            <li>UPS (Uninterruptible Power Supply) converts AC → DC → AC — losing <strong>3–10%</strong> as heat in the process</li>
+            <li>Efficiency is highest when loaded at <strong>30–80% of rated capacity</strong></li>
+            <li>Lead-acid batteries need replacement every <strong>3–5 years</strong>; lithium-ion every 8–10 years</li>
+            <li>Double-conversion (online) UPS is most reliable but least efficient (<strong>90–95%</strong>)</li>
+            <li>Lithium-ion UPS systems are <strong>40% lighter</strong> and <strong>10–15% more efficient</strong> than lead-acid</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="safety">
+          <ul class="info-list warning-list">
+            <li>Lead-acid batteries produce <strong>hydrogen gas</strong> — adequate ventilation is mandatory</li>
+            <li>Battery acid (sulfuric acid) causes severe chemical burns — use PPE for maintenance</li>
+            <li>Never short circuit battery terminals — high-current arc flash hazard</li>
+            <li>Old batteries can swell and leak — inspect monthly</li>
+          </ul>
+        </div>
+        <div class="tab-content" data-content="tips">
+          <ul class="info-list tip-list">
+            <li>Size your UPS correctly — running at <strong>30–80% load</strong> is the efficiency sweet spot</li>
+            <li>Use <strong>eco-mode</strong> on modern UPS for 98%+ efficiency when power quality is good</li>
+            <li>Upgrade to <strong>lithium-ion batteries</strong> — longer life, more efficient, less maintenance</li>
+            <li>Monitor battery health and replace proactively — failure during an outage is catastrophic</li>
+          </ul>
+        </div>
+        <div class="app-compare">
+          <div class="compare-bar">
+            <span class="compare-label">Lead-acid (old)</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:100%;background:#ef4444"></div></div>
+            <span class="compare-val">85% efficiency</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Li-ion online</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:60%;background:#f59e0b"></div></div>
+            <span class="compare-val">95% efficiency</span>
+          </div>
+          <div class="compare-bar">
+            <span class="compare-label">Li-ion eco-mode</span>
+            <div class="bar-bg"><div class="bar-fill" style="width:20%;background:#22c55e"></div></div>
+            <span class="compare-val">99% efficiency</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ POLLUTION VISUALIZER ══════════════ -->
+<section class="section pollution-section" id="pollution">
+  <div class="container">
+    <div class="section-tag">🌫️ Environmental Impact</div>
+    <h2 class="section-title">How Appliances Pollute</h2>
+    <p class="section-sub">Every kWh of electricity from coal releases <strong>~0.82 kg of CO₂</strong>. See the real-world pollution footprint of each appliance in action.</p>
+
+    <!-- Pollution Canvas Scene -->
+    <div class="pollution-scene-wrapper">
+      <div class="pollution-controls">
+        <p class="pctrl-label">Select an appliance to see its pollution:</p>
+        <div class="pctrl-btns" id="pollutionBtns">
+          <button class="pctrl-btn active" data-ap="ac">❄️ AC</button>
+          <button class="pctrl-btn" data-ap="tv">📺 TV</button>
+          <button class="pctrl-btn" data-ap="fridge">🧊 Fridge</button>
+          <button class="pctrl-btn" data-ap="fan">🌀 Fan</button>
+          <button class="pctrl-btn" data-ap="led">💡 LED</button>
+          <button class="pctrl-btn" data-ap="server">🗄️ Server</button>
+          <button class="pctrl-btn" data-ap="kettle">☕ Kettle</button>
+          <button class="pctrl-btn" data-ap="desktop">🖥️ Desktop</button>
+        </div>
+      </div>
+      <div class="pollution-scene">
+        <canvas id="pollutionCanvas" width="900" height="380"></canvas>
+        <div class="pollution-info-panel" id="pollutionInfo">
+          <div class="pi-header">
+            <span class="pi-icon" id="piIcon">❄️</span>
+            <div>
+              <div class="pi-name" id="piName">Air Conditioner</div>
+              <div class="pi-watt" id="piWatt">1500W average</div>
+            </div>
+          </div>
+          <div class="pi-metrics">
+            <div class="pi-metric">
+              <div class="pi-metric-val" id="piCO2">1.23 kg</div>
+              <div class="pi-metric-lbl">CO₂ / hour</div>
+            </div>
+            <div class="pi-metric">
+              <div class="pi-metric-val" id="piDaily">29.5 kg</div>
+              <div class="pi-metric-lbl">CO₂ / day (8h)</div>
+            </div>
+            <div class="pi-metric">
+              <div class="pi-metric-val" id="piEquiv">🌳 1.2</div>
+              <div class="pi-metric-lbl">Trees to offset/day</div>
+            </div>
+          </div>
+          <div class="pi-tip" id="piTip">Set AC to 24°C and use sleep mode to cut CO₂ by up to 36%.</div>
+        </div>
+      </div>
+      <div class="pollution-legend">
+        <div class="pleg-item"><span class="pleg-dot" style="background:#6b7280"></span> CO₂ Particles</div>
+        <div class="pleg-item"><span class="pleg-dot" style="background:#f59e0b"></span> Heat Emission</div>
+        <div class="pleg-item"><span class="pleg-dot" style="background:#3b82f6"></span> Energy Flow</div>
+        <div class="pleg-item"><span class="pleg-dot" style="background:#ef4444"></span> High Pollution</div>
+        <div class="pleg-item"><span class="pleg-dot" style="background:#22c55e"></span> Low Pollution</div>
+      </div>
+    </div>
+
+    <!-- Pollution Comparison Chart -->
+    <h3 class="poll-compare-title">Annual CO₂ Emissions by Appliance (Running 8 hrs/day)</h3>
+    <div class="poll-bar-chart" id="pollBarChart">
+      <!-- JS populated -->
+    </div>
+
+    <!-- Global Impact Facts -->
+    <div class="impact-facts-grid">
+      <div class="impact-fact">
+        <div class="if-num">21%</div>
+        <div class="if-label">of global electricity is consumed by residential buildings</div>
+      </div>
+      <div class="impact-fact">
+        <div class="if-num">0.82kg</div>
+        <div class="if-label">of CO₂ released per kWh from coal-fired power plants</div>
+      </div>
+      <div class="impact-fact">
+        <div class="if-num">1.5T</div>
+        <div class="if-label">of CO₂ per year from electricity in an average Indian home</div>
+      </div>
+      <div class="impact-fact">
+        <div class="if-num">48</div>
+        <div class="if-label">trees needed to absorb 1 tonne of CO₂ per year</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ VIDEO LIBRARY ══════════════ -->
+<section class="section videos-section" id="videos">
+  <div class="container">
+    <div class="section-tag">▶ Video Library</div>
+    <h2 class="section-title">Watch &amp; Learn</h2>
+    <p class="section-sub">Curated educational videos on energy efficiency, renewable energy, and climate science — hand-picked from trusted educational channels.</p>
+
+    <div class="video-category-tabs">
+      <button class="vcat-btn active" data-cat="all">All</button>
+      <button class="vcat-btn" data-cat="efficiency">Energy Efficiency</button>
+      <button class="vcat-btn" data-cat="renewable">Renewables</button>
+      <button class="vcat-btn" data-cat="climate">Climate Science</button>
+      <button class="vcat-btn" data-cat="tech">Green Tech</button>
+    </div>
+
+    <div class="video-grid" id="videoGrid">
+      <!-- VIDEO CARDS — embedded YouTube iframes -->
+
+      <div class="video-card" data-cat="efficiency">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/oomk3F8Xzmg" title="How Do LED Lights Work?" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-efficiency">Energy Efficiency</span>
+          <h4 class="video-title">How Do LED Lights Work?</h4>
+          <p class="video-desc">A clear visual explanation of how LED lights convert electricity into light — and why they're 90% more efficient than incandescent bulbs.</p>
+          <div class="video-source">📺 Lesics Engineering</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="efficiency">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/MhEDGMRlLwQ" title="How Air Conditioners Work" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-efficiency">Energy Efficiency</span>
+          <h4 class="video-title">How Air Conditioners Work</h4>
+          <p class="video-desc">Understanding refrigeration cycles and how inverter technology dramatically reduces AC power consumption in modern systems.</p>
+          <div class="video-source">📺 Engineering Mindset</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="renewable">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/1kUE0BZtTRc" title="How do Solar Panels Work?" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-renewable">Renewables</span>
+          <h4 class="video-title">How do Solar Panels Work?</h4>
+          <p class="video-desc">From photons to electrons — the physics of photovoltaic cells explained with brilliant animations. Perfect for understanding India's solar revolution.</p>
+          <div class="video-source">📺 TED-Ed</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="climate">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/G4H1N_yXBiA" title="Climate Change 101 | National Geographic" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-climate">Climate Science</span>
+          <h4 class="video-title">Climate Change 101</h4>
+          <p class="video-desc">National Geographic explains the science behind climate change, the greenhouse effect, and why energy conservation is humanity's most urgent task.</p>
+          <div class="video-source">📺 National Geographic</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="renewable">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/2b3ttqYDwF0" title="How Wind Turbines Work" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-renewable">Renewables</span>
+          <h4 class="video-title">How Wind Turbines Work</h4>
+          <p class="video-desc">A deep dive into the engineering of wind turbines — blades, generators, and how kinetic energy becomes electricity at scale.</p>
+          <div class="video-source">📺 Lesics Engineering</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="tech">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/S2zvvB5BRks" title="Inside a Data Center" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-tech">Green Tech</span>
+          <h4 class="video-title">Inside Google's Data Center</h4>
+          <p class="video-desc">Go inside one of the world's most efficient data centers and see how Google achieves a PUE of 1.1 through liquid cooling and AI-powered efficiency.</p>
+          <div class="video-source">📺 Google Data Centers</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="efficiency">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/Gtp51eZkwoI" title="Energy Efficiency in Buildings" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-efficiency">Energy Efficiency</span>
+          <h4 class="video-title">Energy Efficiency in Buildings</h4>
+          <p class="video-desc">How modern building design, insulation, smart systems, and occupant behaviour combine to create near-zero energy buildings.</p>
+          <div class="video-source">📺 Kurzgesagt</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="climate">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/OWXoRSIxyIU" title="What is the Greenhouse Effect?" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-climate">Climate Science</span>
+          <h4 class="video-title">The Greenhouse Effect Explained</h4>
+          <p class="video-desc">A visual walkthrough of how CO₂ and other greenhouse gases trap heat in Earth's atmosphere and accelerate global warming.</p>
+          <div class="video-source">📺 NASA Climate</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="renewable">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/cqOqfEzqfFc" title="India's Solar Energy Revolution" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-renewable">Renewables</span>
+          <h4 class="video-title">India's Solar Energy Revolution</h4>
+          <p class="video-desc">How India became one of the world's fastest-growing solar energy markets, targeting 500 GW of renewables by 2030.</p>
+          <div class="video-source">📺 DW Documentary</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="tech">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/yiutVFKnDkY" title="How Electric Vehicles Work" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-tech">Green Tech</span>
+          <h4 class="video-title">How Electric Vehicles Work</h4>
+          <p class="video-desc">The engineering behind electric motors, battery packs, regenerative braking, and why EVs produce zero direct tailpipe emissions.</p>
+          <div class="video-source">📺 Engineering Explained</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="efficiency">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/ZR3wLjaq6sQ" title="How Refrigerators Work" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-efficiency">Energy Efficiency</span>
+          <h4 class="video-title">How Refrigerators Work</h4>
+          <p class="video-desc">The refrigeration cycle demystified — compressors, condensers, evaporators and how inverter compressors save energy by varying speed.</p>
+          <div class="video-source">📺 Lesics Engineering</div>
+        </div>
+      </div>
+
+      <div class="video-card" data-cat="climate">
+        <div class="video-thumb-wrap">
+          <iframe class="video-iframe" src="https://www.youtube.com/embed/B7qdMuOJAgo" title="Carbon Footprint Explained" loading="lazy" allowfullscreen></iframe>
+        </div>
+        <div class="video-meta">
+          <span class="video-badge badge-climate">Climate Science</span>
+          <h4 class="video-title">Carbon Footprint Explained</h4>
+          <p class="video-desc">What is a carbon footprint, how is it measured, and what practical steps can individuals and households take to reduce theirs significantly?</p>
+          <div class="video-source">📺 TED-Ed</div>
+        </div>
+      </div>
+
+    </div><!-- end video-grid -->
+  </div>
+</section>
+
+<!-- ══════════════ ARTICLES & READING LINKS ══════════════ -->
+<section class="section articles-section" id="articles">
+  <div class="container">
+    <div class="section-tag">📰 Reading Material</div>
+    <h2 class="section-title">Essential Articles &amp; Resources</h2>
+    <p class="section-sub">Hand-curated articles from the world's top energy, science, and environment organizations — all free to read online.</p>
+
+    <div class="article-filter-row">
+      <button class="acat-btn active" data-acat="all">All</button>
+      <button class="acat-btn" data-acat="efficiency">Efficiency</button>
+      <button class="acat-btn" data-acat="renewable">Renewables</button>
+      <button class="acat-btn" data-acat="climate">Climate</button>
+      <button class="acat-btn" data-acat="india">India Focus</button>
+      <button class="acat-btn" data-acat="tech">Technology</button>
+    </div>
+
+    <div class="articles-grid" id="articlesGrid">
+
+      <!-- ─── EFFICIENCY ─── -->
+      <a href="https://www.iea.org/topics/energy-efficiency" target="_blank" rel="noopener" class="article-card" data-acat="efficiency">
+        <div class="ac-top">
+          <span class="ac-source-logo">IEA</span>
+          <span class="ac-tag tag-efficiency">Efficiency</span>
+        </div>
+        <h4 class="ac-title">Energy Efficiency — IEA Global Tracker</h4>
+        <p class="ac-desc">The International Energy Agency's definitive annual report on global energy efficiency progress, policies, and what needs to change to meet 2030 targets.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">iea.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.energy.gov/energysaver/energy-saver" target="_blank" rel="noopener" class="article-card" data-acat="efficiency">
+        <div class="ac-top">
+          <span class="ac-source-logo">DOE</span>
+          <span class="ac-tag tag-efficiency">Efficiency</span>
+        </div>
+        <h4 class="ac-title">Energy Saver Guide — U.S. Department of Energy</h4>
+        <p class="ac-desc">Comprehensive tips for saving energy and money at home — covering heating, cooling, lighting, appliances, and electronics with real cost savings data.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">energy.gov</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.beeindia.gov.in/content/about-bee" target="_blank" rel="noopener" class="article-card" data-acat="india">
+        <div class="ac-top">
+          <span class="ac-source-logo">BEE</span>
+          <span class="ac-tag tag-india">India</span>
+        </div>
+        <h4 class="ac-title">Bureau of Energy Efficiency — India</h4>
+        <p class="ac-desc">India's official energy efficiency body — learn how BEE star ratings work, PAT scheme, Standards &amp; Labelling programme, and national energy targets.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">beeindia.gov.in</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.energystar.gov/products" target="_blank" rel="noopener" class="article-card" data-acat="efficiency">
+        <div class="ac-top">
+          <span class="ac-source-logo">★</span>
+          <span class="ac-tag tag-efficiency">Efficiency</span>
+        </div>
+        <h4 class="ac-title">ENERGY STAR Certified Products Guide</h4>
+        <p class="ac-desc">Explore the full database of ENERGY STAR certified products — refrigerators, ACs, computers, lighting, and more — with efficiency ratings and cost savings.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">energystar.gov</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <!-- ─── RENEWABLES ─── -->
+      <a href="https://www.irena.org/Energy-Transition/Technology/Solar-energy" target="_blank" rel="noopener" class="article-card" data-acat="renewable">
+        <div class="ac-top">
+          <span class="ac-source-logo">IRENA</span>
+          <span class="ac-tag tag-renewable">Renewable</span>
+        </div>
+        <h4 class="ac-title">Solar Energy — IRENA Deep Dive</h4>
+        <p class="ac-desc">The International Renewable Energy Agency's complete resource on solar PV — technology, costs, deployment data, and how solar can cover 25% of global electricity.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">irena.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.nrel.gov/research/re-solar.html" target="_blank" rel="noopener" class="article-card" data-acat="renewable">
+        <div class="ac-top">
+          <span class="ac-source-logo">NREL</span>
+          <span class="ac-tag tag-renewable">Renewable</span>
+        </div>
+        <h4 class="ac-title">Solar Research — National Renewable Energy Lab</h4>
+        <p class="ac-desc">NREL's cutting-edge solar research: perovskite cells, bifacial panels, floating solar, and solar-wind hybrid systems pushing beyond 30% efficiency.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">nrel.gov</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://mnre.gov.in/" target="_blank" rel="noopener" class="article-card" data-acat="india">
+        <div class="ac-top">
+          <span class="ac-source-logo">MNRE</span>
+          <span class="ac-tag tag-india">India</span>
+        </div>
+        <h4 class="ac-title">Ministry of New &amp; Renewable Energy — India</h4>
+        <p class="ac-desc">India's official renewable energy ministry — solar rooftop schemes, PM-KUSUM for farmers, wind energy tenders, and the roadmap to 500 GW by 2030.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">mnre.gov.in</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.renewableenergyworld.com/" target="_blank" rel="noopener" class="article-card" data-acat="renewable">
+        <div class="ac-top">
+          <span class="ac-source-logo">REW</span>
+          <span class="ac-tag tag-renewable">Renewable</span>
+        </div>
+        <h4 class="ac-title">Renewable Energy World — News &amp; Analysis</h4>
+        <p class="ac-desc">Latest news, technical articles, and analysis on solar, wind, geothermal, and hydropower from an industry-leading publication.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">renewableenergyworld.com</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <!-- ─── CLIMATE ─── -->
+      <a href="https://climate.nasa.gov/evidence/" target="_blank" rel="noopener" class="article-card" data-acat="climate">
+        <div class="ac-top">
+          <span class="ac-source-logo">NASA</span>
+          <span class="ac-tag tag-climate">Climate</span>
+        </div>
+        <h4 class="ac-title">Climate Change Evidence — NASA</h4>
+        <p class="ac-desc">NASA's comprehensive evidence page for climate change — global temperature rise, ice sheet loss, sea level rise, and ocean acidification data with interactive charts.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">climate.nasa.gov</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.ipcc.ch/report/ar6/wg1/" target="_blank" rel="noopener" class="article-card" data-acat="climate">
+        <div class="ac-top">
+          <span class="ac-source-logo">IPCC</span>
+          <span class="ac-tag tag-climate">Climate</span>
+        </div>
+        <h4 class="ac-title">IPCC Sixth Assessment Report (AR6)</h4>
+        <p class="ac-desc">The world's most authoritative climate science report — the physical science basis for climate change, projections, and what 1.5°C vs 2°C warming means for the planet.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">ipcc.ch</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://unfccc.int/topics/mitigation/the-big-picture/what-do-countries-need-to-do-to-achieve-the-goals-of-the-paris-agreement" target="_blank" rel="noopener" class="article-card" data-acat="climate">
+        <div class="ac-top">
+          <span class="ac-source-logo">UN</span>
+          <span class="ac-tag tag-climate">Climate</span>
+        </div>
+        <h4 class="ac-title">Paris Agreement — What Countries Must Do</h4>
+        <p class="ac-desc">The United Nations breakdown of national commitments under the Paris Agreement to limit global warming to 1.5°C and the role of energy transitions.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">unfccc.int</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <!-- ─── INDIA FOCUS ─── -->
+      <a href="https://www.cea.nic.in/report/annual/annualreport/annual_report-2023.pdf" target="_blank" rel="noopener" class="article-card" data-acat="india">
+        <div class="ac-top">
+          <span class="ac-source-logo">CEA</span>
+          <span class="ac-tag tag-india">India</span>
+        </div>
+        <h4 class="ac-title">Central Electricity Authority — Annual Report 2023</h4>
+        <p class="ac-desc">India's electricity statistics — installed capacity, generation mix, per capita consumption, T&amp;D losses, and the country's transition to renewable energy.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">cea.nic.in</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.teriin.org/topics/energy-efficiency" target="_blank" rel="noopener" class="article-card" data-acat="india">
+        <div class="ac-top">
+          <span class="ac-source-logo">TERI</span>
+          <span class="ac-tag tag-india">India</span>
+        </div>
+        <h4 class="ac-title">TERI — Energy Efficiency Research India</h4>
+        <p class="ac-desc">The Energy and Resources Institute's research on energy efficiency in Indian buildings, industry, transport, and households — with policy recommendations.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">teriin.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <!-- ─── TECHNOLOGY ─── -->
+      <a href="https://www.iea.org/reports/data-centres-and-data-transmission-networks" target="_blank" rel="noopener" class="article-card" data-acat="tech">
+        <div class="ac-top">
+          <span class="ac-source-logo">IEA</span>
+          <span class="ac-tag tag-tech">Technology</span>
+        </div>
+        <h4 class="ac-title">Data Centers &amp; Networks — IEA Energy Report</h4>
+        <p class="ac-desc">A detailed IEA analysis of global data center energy consumption, efficiency trends, the rise of AI workloads, and sustainable data center design practices.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">iea.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.sciencedirect.com/science/article/pii/S0960148121014865" target="_blank" rel="noopener" class="article-card" data-acat="tech">
+        <div class="ac-top">
+          <span class="ac-source-logo">SCI</span>
+          <span class="ac-tag tag-tech">Technology</span>
+        </div>
+        <h4 class="ac-title">Smart Home Energy Management — Research Review</h4>
+        <p class="ac-desc">Peer-reviewed survey of smart home energy management systems (SHEMS) — IoT sensors, machine learning, demand response, and measured energy savings in real homes.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">sciencedirect.com</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.iea.org/commentaries/the-world-can-cut-energy-use-by-more-than-40-by-2040" target="_blank" rel="noopener" class="article-card" data-acat="tech">
+        <div class="ac-top">
+          <span class="ac-source-logo">IEA</span>
+          <span class="ac-tag tag-efficiency">Efficiency</span>
+        </div>
+        <h4 class="ac-title">IEA: World Can Cut Energy Use 40% by 2040</h4>
+        <p class="ac-desc">How heat pumps, EVs, better insulation, and efficient appliances can cut global energy use by more than 40% by 2040 — without sacrificing comfort or productivity.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">iea.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.wri.org/insights/how-reduce-your-carbon-footprint" target="_blank" rel="noopener" class="article-card" data-acat="climate">
+        <div class="ac-top">
+          <span class="ac-source-logo">WRI</span>
+          <span class="ac-tag tag-climate">Climate</span>
+        </div>
+        <h4 class="ac-title">How to Reduce Your Carbon Footprint — WRI</h4>
+        <p class="ac-desc">World Resources Institute's practical guide to reducing your personal carbon footprint — home energy, transport, food choices, and consumption — with the biggest-impact actions first.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">wri.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.epa.gov/ghgemissions/sources-greenhouse-gas-emissions" target="_blank" rel="noopener" class="article-card" data-acat="climate">
+        <div class="ac-top">
+          <span class="ac-source-logo">EPA</span>
+          <span class="ac-tag tag-climate">Climate</span>
+        </div>
+        <h4 class="ac-title">Sources of Greenhouse Gas Emissions — EPA</h4>
+        <p class="ac-desc">A detailed breakdown of where greenhouse gases come from — electricity production, transport, industry, agriculture, and commercial/residential buildings — with sector-by-sector data.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">epa.gov</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.carbonbrief.org/" target="_blank" rel="noopener" class="article-card" data-acat="climate">
+        <div class="ac-top">
+          <span class="ac-source-logo">CB</span>
+          <span class="ac-tag tag-climate">Climate</span>
+        </div>
+        <h4 class="ac-title">Carbon Brief — Climate &amp; Energy Journalism</h4>
+        <p class="ac-desc">Award-winning data journalism covering climate science and energy policy — interactive charts, explainers on extreme weather, and country-level emission profiles.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">carbonbrief.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+      <a href="https://www.iea.org/topics/appliances-and-equipment" target="_blank" rel="noopener" class="article-card" data-acat="efficiency">
+        <div class="ac-top">
+          <span class="ac-source-logo">IEA</span>
+          <span class="ac-tag tag-efficiency">Efficiency</span>
+        </div>
+        <h4 class="ac-title">Appliances &amp; Equipment — IEA Policy Guide</h4>
+        <p class="ac-desc">How minimum energy performance standards (MEPS) and labelling programmes for appliances have saved trillions of kWh globally — and what's needed next.</p>
+        <div class="ac-footer">
+          <span class="ac-domain">iea.org</span>
+          <span class="ac-arrow">→</span>
+        </div>
+      </a>
+
+    </div><!-- end articles-grid -->
+  </div>
+</section>
+
+<!-- ══════════════ GLOSSARY ══════════════ -->
+<section class="section glossary-section" id="glossary">
+  <div class="container">
+    <div class="section-tag">📖 Key Terms</div>
+    <h2 class="section-title">Energy Glossary</h2>
+    <p class="section-sub">Know the terms that appear in the quiz game</p>
+    <div class="glossary-search-wrap">
+      <input type="text" id="glossarySearch" class="glossary-search" placeholder="🔍 Search terms..."/>
+    </div>
+    <div class="glossary-grid" id="glossaryGrid">
+      <!-- JS populated -->
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ QUICK QUIZ PREP ══════════════ -->
+<section class="section quiz-prep-section" id="quiz-prep">
+  <div class="container">
+    <div class="section-tag">🧠 Quiz Prep</div>
+    <h2 class="section-title">Key Facts to Remember</h2>
+    <p class="section-sub">Flash cards of the most important facts for the quiz</p>
+    <div class="flashcard-grid" id="flashcardGrid"></div>
+    <div class="flashcard-nav">
+      <button class="fc-btn" id="prevCard">← Prev</button>
+      <span id="fcCounter">1 / 10</span>
+      <button class="fc-btn" id="nextCard">Next →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CTA ══════════════ -->
+<section class="cta-section" id="quiz-cta">
+  <div class="cta-bg">
+    <div class="cta-orb cta-orb1"></div>
+    <div class="cta-orb cta-orb2"></div>
+  </div>
+  <div class="cta-content">
+    <div class="cta-badge">🎮 Ready to Play?</div>
+    <h2 class="cta-title">Test Your Knowledge</h2>
+    <p class="cta-sub">You've studied the rooms, mastered the appliances, and learned the facts. Now put it all to the test in the EcoEnergy Quest game!</p>
+    <div class="cta-checklist">
+      <div class="cta-check">✅ 5 Levels — Living Room to Data Center</div>
+      <div class="cta-check">✅ 90+ Quiz Questions on Energy</div>
+      <div class="cta-check">✅ Appliance Insights After Every Quiz</div>
+      <div class="cta-check">✅ Score and Star Tracking Per Room</div>
+    </div>
+    <a href="#" class="cta-btn">⚡ Launch EcoEnergy Quest</a>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <span>⚡</span> EcoLearn Hub
+    </div>
+    <div class="footer-links">
+      <a href="#hero">Top</a>
+      <a href="#overview">Overview</a>
+      <a href="#glossary">Glossary</a>
+    </div>
+    <div class="footer-credit">Built for EcoEnergy Quest · Save Energy, Save Earth 🌍</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
